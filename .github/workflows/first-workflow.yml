@@ -14,7 +14,7 @@ jobs:
         run: echo "Hello from GitHub Actions!"
 
       - name: Show Current Date
-        run: Date
+        run: date
 
       - name: Show Repository
         run: echo "Repository is $GITHUB_REPOSITORY"
